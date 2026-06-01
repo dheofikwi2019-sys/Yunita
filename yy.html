@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUNITA</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    overflow:hidden;
+}
+
+.card{
+    width:90%;
+    max-width:600px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    color:white;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+    animation:fadeIn 2s ease;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    color:#d1d5db;
+    margin-bottom:25px;
+    font-size:1.1rem;
+}
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(45deg,#f59e0b,#f97316);
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(249,115,22,0.4);
+}
+
+.message{
+    margin-top:25px;
+    line-height:1.8;
+    display:none;
+    animation:fadeIn 1s ease;
+}
+
+.heart{
+    position:absolute;
+    color:rgba(255,255,255,0.15);
+    font-size:25px;
+    animation:float 8s linear infinite;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy Birthday</h1>
+
+   <h2>YUNITA</h2>
+
+    <button onclick="showMessage()">
+        Buka Ucapan
+    </button>
+
+    <div class="message" id="message">
+        <p>
+            Selamat ulang tahun mbull wkwk!🎉
+        </p>
+
+        <br>
+
+        <p>
+           Dah 23 aja nih wkwk, Semoga apa yang di inginkan tercapai ya,
+           Kerjanya semangat, gak cengeng lagi, sehat terus, jangan ngopi terus wkwk,
+           Do'a yang terbaik lah intinya✨.
+        </p>
+
+        <br>
+
+        <p>
+          🎊 02-06-2003_02-06-2026🎊
+        </p>
+
+        <br>
+
+        <h3>✨ Have a wonderful birthday ✨</h3>
+    </div>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("message").style.display = "block";
+}
+
+for(let i=0;i<30;i++){
+    let star=document.createElement("div");
+    star.className="heart";
+    star.innerHTML="⭐";
+    star.style.left=Math.random()*100+"vw";
+    star.style.animationDuration=(Math.random()*5+5)+"s";
+    star.style.fontSize=(Math.random()*20+15)+"px";
+    document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
